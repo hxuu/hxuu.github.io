@@ -1,6 +1,6 @@
 ---
 name: 'Hxuu'
-avatar: 'https://0.gravatar.com/avatar/c4a3c17231a728390f699c398733cfc43aad0f2766ea82f773ad90b129242d7e?size=256'
+avatar: 'https://gravatar.com/userimage/280675435/0f70c7eb320f9ed185b11f5df7c60f4c.jpeg?v=1778770113000&size=256'
 bio: "I am. I believe what I'm offering is worth your while."
 website: 'https://hxuu.github.io/'
 twitter: 'https://twitter.com/hxuu0'
