@@ -408,7 +408,7 @@ function oracle(prefix) {
 
 With the `API_KEY` obtained from the response splitting step, we can host this exploit on our origin and deliver it. Note that Chrome normally blocks Service Worker registration on non-localhost HTTP origins, but the challenge author thoughtfully included our origin in the safe list via the `--unsafely-treat-insecure-origin-as-secure` flag.
 
-Credit where credit is due: the original issue author provided an excellent automated [solver](https://github.com/ZeyadZonkorany/MY-CTF-CHALLENGES/blob/main/Sekai%20CTF%202026/EnD/solver.js). I highly recommend studying it for the exact implementation details. My goal here was to focus on the underlying theory and intuition rather than repeating what other security researchers have already published.
+Credit where credit is due: the original challenge author provided an excellent automated [solver](https://github.com/ZeyadZonkorany/MY-CTF-CHALLENGES/blob/main/Sekai%20CTF%202026/EnD/solver.js). I highly recommend studying it for the exact implementation details. My goal here was to focus on the underlying theory and intuition rather than repeating what other security researchers have already published.
 
 After all is said and done, we retrieve the flag and move to our next challenge :)
 
