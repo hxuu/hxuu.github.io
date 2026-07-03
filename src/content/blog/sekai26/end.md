@@ -30,7 +30,7 @@ editPost:
 
 This one took the most time, and taught me how to check for the Chromium version my Puppeteer bot is actually using.
 
-TL;DR: ...
+**TL;DR:** The dev tried killing our XSS by forcing `Content-Length: 0` on script fetches. We bypass it by desyncing Chrome's HTTP/1.1 socket pool. Once we popped XSS, we leaked the cross-origin flag using an audio range request cache bug (shoutout to the bot running an older Chromium v126). Valid prefixes return a `206 Partial Content` which throws a detectable error when routed into a CSS fetch, while `416` doesn't.
 
 Enjoy!
 
