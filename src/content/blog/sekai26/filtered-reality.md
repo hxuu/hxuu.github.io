@@ -266,7 +266,7 @@ Instead of statically analyzing the regex, I set a breakpoint and observed how m
 
 The `index.php` page is STILL served, with NO ERRORS!
 
-It turns out Apache's `mod_php` is responsible for this desync. It reads the initial `index.php`, routes us there, but passes the *entire, URL-decoded path* (including the newline) to WordPress. When WordPress runs its regex against this multi-line string, it grabs the *last* instance (`/wp-admin/foo.php`) instead of the first, successfully spoofing the screen ID to whatever we want.
+It turns out Apache's `mod_php` is responsible for this desync. It reads the initial `index.php`, routes us there, but passes the *entire, URL-decoded path* (including the newline) to WordPress. When WordPress runs its regex against this multi-line string, it grabs the *last* instance (`/wp-admin/toplevel_page_archive-desk`) instead of the first, successfully spoofing the screen ID to whatever we want.
 
 Time to grab that nonce.
 
