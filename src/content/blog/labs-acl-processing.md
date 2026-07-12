@@ -4,7 +4,7 @@ description: "14 hands-on labs covering every aspect of OVN ACL processing: dire
 date: 2026-07-11T00:00:00+01:00
 tags: ["ovn", "ovs", "networking", "sdn", "openflow", "acl", "labs"]
 authors: ["hxuu"]
-draft: true
+draft: false
 ---
 
 These labs are designed to accompany the [OVN ACL Processing deep dive](/blog/writeup-acl-processing). Each lab is self-contained and can be run on a local OVN deployment. Work through them sequentially — each builds on concepts from the previous one.

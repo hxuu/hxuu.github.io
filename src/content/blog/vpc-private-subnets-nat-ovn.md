@@ -4,7 +4,7 @@ description: "I built a 5-node OVN cluster on libvirt, implemented a VPC with pr
 date: 2026-06-30T00:00:00+01:00
 tags: ["networking", "ovn", "ovs", "devops", "infrastructure", "linux", "virtualization", "load-balancing"]
 authors: ["hxuu"]
-draft: true
+draft: false
 ---
 
 There's a specific kind of satisfaction that comes from building infrastructure
