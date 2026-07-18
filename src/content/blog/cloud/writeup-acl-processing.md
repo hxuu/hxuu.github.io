@@ -3,6 +3,7 @@ title: "OVN ACL Processing: How a Simple `ovn-nbctl acl-add` Becomes OpenFlow"
 description: "I traced the full lifecycle of an OVN ACL — from the moment you type ovn-nbctl acl-add, through northd scanning, pipeline stage generation, conntrack commitment, all the way to the OpenFlow rules hitting your datapath. Here's everything I found along the way."
 date: 2026-07-10T00:00:00+01:00
 tags: ["ovn", "ovs", "networking", "sdn", "openflow", "acl"]
+image: ./abstract.png
 authors: ["hxuu"]
 draft: false
 ---

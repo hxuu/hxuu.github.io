@@ -2,6 +2,7 @@
 title: "Building an AWS-Style VPC with Private Subnets and NAT Using OVN"
 description: "I built a 5-node OVN cluster on libvirt, implemented a VPC with private subnets, SNAT, and load balancing, debugging through a database crash, stale chassis references, a per-chassis conntrack design constraint, and deep OpenFlow tracing. Full technical walkthrough."
 date: 2026-06-30T00:00:00+01:00
+image: ./abstract.png
 tags: ["networking", "ovn", "ovs", "devops", "infrastructure", "linux", "virtualization", "load-balancing"]
 authors: ["hxuu"]
 draft: false

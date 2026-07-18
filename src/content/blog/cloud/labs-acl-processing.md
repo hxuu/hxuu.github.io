@@ -3,6 +3,7 @@ title: "Labs: OVN ACL Processing — A Hands-On Walkthrough"
 description: "14 hands-on labs covering every aspect of OVN ACL processing: direction mapping, allow-related conntrack, drop ACLs with BLOCK hints, stateless ACLs, tiered evaluation, universal flows, port groups, reject actions, logging, and more."
 date: 2026-07-11T00:00:00+01:00
 tags: ["ovn", "ovs", "networking", "sdn", "openflow", "acl", "labs"]
+image: ./abstract.png
 authors: ["hxuu"]
 draft: false
 ---
