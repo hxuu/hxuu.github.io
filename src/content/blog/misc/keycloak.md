@@ -1,5 +1,5 @@
 ---
-title: "keycloak security mastery lab"
+title: "Keycloak security mastery lab"
 date: 2026-07-17T11:01:07+01:00
 tags: ["bug-bounty", "keycloak", "iam", "oidc", "oauth"]
 image: ../cloud/abstract.png
