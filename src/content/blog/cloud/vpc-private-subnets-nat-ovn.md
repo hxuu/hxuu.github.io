@@ -5,7 +5,7 @@ date: 2026-06-30T00:00:00+01:00
 image: ./abstract.png
 tags: ["networking", "ovn", "ovs", "devops", "infrastructure", "linux", "virtualization", "load-balancing"]
 authors: ["hxuu"]
-draft: false
+draft: true
 ---
 
 There's a specific kind of satisfaction that comes from building infrastructure

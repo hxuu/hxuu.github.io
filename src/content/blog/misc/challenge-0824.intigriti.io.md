@@ -6,7 +6,7 @@ image: ./challenge-0824.intigriti.io.png
 author: "hxuu"
 showToc: true
 TocOpen: false
-draft: false
+draft: true
 hidemeta: false
 comments: false
 description: "How I chained a bleach bypass, client-side path traversal, and an open redirect to steal cookies through an outerHTML sink."

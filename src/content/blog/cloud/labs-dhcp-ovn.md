@@ -5,7 +5,7 @@ date: 2026-07-17T00:00:00+01:00
 tags: ["ovn", "ovs", "networking", "sdn", "dhcp", "labs"]
 image: ./abstract.png
 authors: ["hxuu"]
-draft: false
+draft: true
 showToc: true
 TocOpen: true
 hidemeta: false

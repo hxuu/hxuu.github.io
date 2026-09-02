@@ -4,6 +4,7 @@ date: 2026-07-17T11:01:07+01:00
 tags: ["bug-bounty", "keycloak", "iam", "oidc", "oauth"]
 image: ../cloud/abstract.png
 author: "hxuu"
+draft: true
 description: "a hands-on bug bounty training guide for keycloak identity and access management. covers protocol foundations, fingerprinting, auth flow exploitation, token attacks, SSRF, account takeover chains, and more."
 ---
 
